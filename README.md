@@ -201,6 +201,12 @@
     </td>
     </tr>
   </table>
+  <br>
+  <div align="center">
+    <a href="https://steamcommunity.com/id/ema28pro/">
+      <img src="https://github-readme-steam-card.vercel.app/status/?steamid=76561199469158845&show_in_game_bg=true&show_recent_game_bg=true" alt="Steam Status"/>
+    </a>
+  </div>
 </details>
 
 <sub align="center">Made with patience and code ☕ — Always learning something new.</sub>
