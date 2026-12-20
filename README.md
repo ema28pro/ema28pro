@@ -203,10 +203,45 @@
   </table>
   <br>
   <div align="center">
+    <a href="https://tokscale.ai/u/ema28pro">
+      <img src="https://tokscale.ai/api/embed/ema28pro/svg?tokens=compact&cost=compact" alt="Tokscale Stats"/>
+    </a>
+    <br><br>
     <a href="https://steamcommunity.com/id/ema28pro/">
       <img src="https://github-readme-steam-card.vercel.app/status/?steamid=76561199469158845&show_in_game_bg=true&show_recent_game_bg=true" alt="Steam Status"/>
     </a>
   </div>
+  <br>
+  <table border="0">
+    <caption><h2 align="center">Wrappeds</h2></caption>
+    <tr>
+      <td align="center">
+        <img src="./img/wrapped/github.png" alt="GitHub Wrapped" width="250"/>
+      </td>
+      <td align="center">
+        <img src="./img/wrapped/steam.png" alt="Steam Wrapped" width="250"/>
+      </td>
+      <td align="center">
+        <img src="./img/wrapped/yt-music.jpg" alt="YouTube Wrapped" width="250"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="./img/wrapped/youtube.jpg" alt="YouTube Music Wrapped" width="250"/>
+      </td>
+      <td align="center">
+        <img src="./img/wrapped/brawl-stars.png" alt="Brawl Stars Wrapped" width="250"/>
+      </td>
+      <td align="center">
+        <img src="./img/wrapped/clash-royale.png" alt="Clash Royale Wrapped" width="250"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="3">
+        <img src="./img/wrapped/discord-w.png" alt="Discord Wrapped" width="520"/>
+      </td>
+    </tr>
+  </table>
 </details>
 
 <sub align="center">Made with patience and code ☕ — Always learning something new.</sub>
