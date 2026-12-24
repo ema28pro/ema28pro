@@ -33,49 +33,8 @@
 🤝 Looking to collaborate on open-source projects <br>
 💻 Coding with a Systems Engineer mindset <br>
 💬 Ask me about anything, I am happy to help and talk <br>
-📫 Reach out to me at: [ctrl.ema28@gmail.com](ctrl.ema28@gmail.com) <br>
+📫 Reach out to me at: [ctrl.ema28@gmail.com](mailto:ctrl.ema28@gmail.com) <br>
 
-
-<details>
-<summary><b>Click me</b></summary>
-
-<br>
-
-<table><tr><td valign="top" width="33%">
-
-<div><h3>Recent Projects</h3></div>
-  
-[obsidian-skip-silence](https://github.com/ema28pro/obsidian-skip-silence) — plugin with custom silence & video speed controls to skip dead time and streamline note-taking  
-
-[discord-plugin-photoshop-2020](https://github.com/ema28pro/discord-plugin-photoshop-2020) — CEP extension + Node.js bridge to display real-time Photoshop canvas details, layer stats, and activity on Discord  
-
-[manga-downloaders](https://github.com/ema28pro/manga-downloaders) — Tampermonkey userscripts to download manga chapters into ZIPs  
-
-[agente-inventario-mercado-central](https://github.com/ema28pro/agente-inventario-mercado-central) — LangChain Pandas DataFrame Agent + Gemini to query supermarket Excel inventories in natural language  
-
-</td><td valign="top" width="34%">
-
-<div><h3>TIL</h3></div>
-
-`NaN != NaN` — why IEEE 754 breaks reflexive equality  
-
-`a[i] == i[a]` — pointer arithmetic commutativity in C `*(a + i)`  
-
-`OffscreenCanvas` — background graphics processing without freezing UI  
-
-`Lost in the Middle` — why LLMs lose attention in the center of long contexts  
-
-`Discord RPC` — currently obsessed with Discord Rich Presence  
-
-</td><td valign="top" width="33%">
-
-<div><h3>Algorithms Problems</h3></div>
-
-[CodinGame](https://www.codingame.com/profile/1b0126a833946858dc2f521afb4de4389706666)  
-
-</td></tr></table>
-
-</details>
 
 ---
 
